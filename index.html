@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поддержка ZeeSpot</title>
+  <meta name="description" content="Поддержка приложения ZeeSpot: почта, подписка App Store и удаление аккаунта.">
+  <meta name="theme-color" content="#F6F7FB">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #F6F7FB;
+      --ink: #1A1A24;
+      --brand: #313152;
+      --muted: #5E5E6E;
+      --line: #E4E4EC;
+      --mail: #F3F3F8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #121214;
+        --ink: #F2F2F7;
+        --brand: #C5C4EA;
+        --muted: #A1A1AA;
+        --line: #2E2E36;
+        --mail: #1C1C22;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: "Avenir Next", Futura, "Trebuchet MS", "Helvetica Neue", sans-serif;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 36rem;
+      margin: 0 auto;
+      padding: 48px 22px 72px;
+    }
+    .mark {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 36px;
+    }
+    .mark img {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: block;
+    }
+    .mark span {
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      color: var(--brand);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 650;
+    }
+    .lead {
+      margin: 0 0 28px;
+      color: var(--muted);
+    }
+    .mail {
+      display: block;
+      margin: 0 0 36px;
+      padding: 16px 18px;
+      background: var(--mail);
+      border-radius: 16px;
+      color: var(--brand);
+      font-size: 1.15rem;
+      font-weight: 650;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .mail:hover, .mail:focus-visible { text-decoration: underline; }
+    section {
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+    p { margin: 0; }
+    p + p { margin-top: 8px; }
+    a { color: var(--brand); }
+    .en { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="mark">
+      <img src="logo.jpg" width="48" height="48" alt="">
+      <span>ZeeSpot</span>
+    </p>
+    <h1>Поддержка</h1>
+    <p class="lead">Эко-приложение: лента, карта пунктов приёма и челленджи. Если что-то сломалось, не приходит письмо или нужно разобраться с аккаунтом — напишите нам.</p>
+    <a class="mail" href="mailto:nickhubobuhov@yandex.ru">nickhubobuhov@yandex.ru</a>
+
+    <section>
+      <h2>Что написать</h2>
+      <p>Почту аккаунта, модель iPhone, версию iOS и что произошло. Если вопрос про конкретный материал — приложите ссылку или название.</p>
+    </section>
+
+    <section>
+      <h2>Подписка App Store</h2>
+      <p>Оплата подписки идёт через Apple. Отменить продление: Настройки → Apple ID → Подписки → ZeeSpot. Доступ сохраняется до конца уже оплаченного периода.</p>
+      <p>Возврат за текущий период запрашивается у Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>Удаление аккаунта</h2>
+      <p>Аккаунт удаляется в приложении. Если пункта нет или удаление не проходит, напишите с почты этого аккаунта — удалим аккаунт и персональные данные.</p>
+    </section>
+
+    <section>
+      <h2>Жалобы и блокировка</h2>
+      <p>Пожаловаться на статью, челлендж, событие, эко-точку или человека и заблокировать пользователя можно в приложении. Если этого недостаточно, напишите на почту выше.</p>
+    </section>
+
+    <section lang="en" class="en">
+      <h2>Support</h2>
+      <p>ZeeSpot is an eco community app: a feed, a map of drop-off points, and challenges. Email <a href="mailto:nickhubobuhov@yandex.ru">nickhubobuhov@yandex.ru</a> with your account email, iPhone model, iOS version, and what went wrong.</p>
+      <p>App Store subscriptions are billed by Apple. Cancel in Settings → Apple ID → Subscriptions. Access lasts until the end of the paid period. Refunds go through <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <p>Delete the account in the app. If that fails, email us from the account address and we will delete the account and its personal data.</p>
+    </section>
+  </main>
+</body>
+</html>
